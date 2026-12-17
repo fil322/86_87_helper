@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Дорожная карта новичка - 87 YouTube, 87 Vimeo, 1156</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#1d2330; --muted:#5d6676; --line:#e3e6eb;
+    --accent:#2f6fde; --accent-soft:#e8f0fd; --ok:#1f8a4c; --ok-soft:#e5f5ec; --warn:#b4541a; --warn-soft:#fdf0e6;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:860px;margin:0 auto;padding:32px 20px 60px}
+  header h1{font-size:28px;line-height:1.25;margin:0 0 8px}
+  header p{color:var(--muted);margin:0 0 6px}
+  .progress{margin:22px 0 30px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;align-items:center;gap:14px}
+  .bar{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
+  .progress span{font-size:14px;color:var(--muted);white-space:nowrap}
+  .step{position:relative;padding-left:58px;margin-bottom:22px}
+  .step:before{content:"";position:absolute;left:21px;top:44px;bottom:-22px;width:2px;background:var(--line)}
+  .step:last-child:before{display:none}
+  .num{position:absolute;left:0;top:4px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;font-size:18px;display:flex;align-items:center;justify-content:center}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .card h2{font-size:19px;margin:0 0 4px}
+  .card .sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+  ul.check{list-style:none;margin:0;padding:0}
+  ul.check li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-top:1px solid var(--line)}
+  ul.check li:first-child{border-top:0}
+  ul.check input{margin-top:5px;width:17px;height:17px;accent-color:var(--ok);flex:none}
+  ul.check label{flex:1}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .btn{display:inline-block;margin-left:6px;font-size:13px;padding:2px 9px;border-radius:99px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+  .btn:hover{text-decoration:none;filter:brightness(.96)}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0}
+  .flow b{background:var(--accent-soft);color:var(--ink);font-weight:500;padding:7px 12px;border-radius:9px;font-size:14px}
+  .flow em{color:var(--muted);font-style:normal}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:6px}
+  .tile{border:1px solid var(--line);border-radius:11px;padding:12px 14px}
+  .tile h3{margin:0 0 4px;font-size:16px}
+  .tile p{margin:0;font-size:14px;color:var(--muted)}
+  .ok{background:var(--ok-soft);border-color:#c5e7d3}
+  .warn{background:var(--warn-soft);border-color:#f2d4bd}
+  .ok h3{color:var(--ok)} .warn h3{color:var(--warn)}
+  .note{font-size:14px;color:var(--muted);margin-top:10px}
+  footer{margin-top:34px;color:var(--muted);font-size:13px;text-align:center}
+  @media (max-width:560px){.step{padding-left:0}.num{position:static;margin-bottom:8px}.step:before{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Дорожная карта новичка</h1>
+    <p>Проекты 87 YouTube, 87 Vimeo и 1156. Идите по шагам сверху вниз - отмечайте сделанное, отметки сохраняются в браузере.</p>
+  </header>
+
+  <div class="progress"><div class="bar"><i id="bar"></i></div><span id="cnt">0 из 0</span></div>
+
+  <section class="step"><div class="num">1</div><div class="card">
+    <h2>Разберитесь, как все устроено</h2>
+    <p class="sub">10-15 минут. Без этого будут вопросы по оплате и Консоли.</p>
+    <ul class="check">
+      <li><input type="checkbox" id="s1a"><label for="s1a">Методичка по сотрудничеству, оплате и Консоли <a class="btn" target="_blank" href="https://docs.google.com/document/d/1QyXr6Df3FxDukXXCZVQ8TBTOGJEGxgqFoDTiAHN_YSo/edit?usp=sharing">открыть</a></label></li>
+      <li><input type="checkbox" id="s1b"><label for="s1b">Главный пост канала 86/87/1156 - правила, оценка, оплата <a class="btn" target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/5fhymmbqq7fdxd8wywrzfc1mua">открыть</a></label></li>
+      <li><input type="checkbox" id="s1c"><label for="s1c">Включите отслеживание треда "ОС и новости от заказчика" - туда приходят все изменения ТЗ <a class="btn" target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/i6f76santprazdf5o8us4fx4ec">открыть</a></label></li>
+    </ul>
+  </div></section>
+
+  <section class="step"><div class="num">2</div><div class="card">
+    <h2>Изучите требования к видео</h2>
+    <p class="sub">Главное - научиться видеть блоки: это 2/3 всех отказов.</p>
+    <ul class="check">
+      <li><input type="checkbox" id="s2a"><label for="s2a">ТЗ в TagMe - всегда актуальная версия в инструкции проекта</label></li>
+      <li><input type="checkbox" id="s2b"><label for="s2b">Алгоритм работы на 87 <a class="btn" target="_blank" href="https://fil322.github.io/86_87_helper">открыть</a></label></li>
+      <li><input type="checkbox" id="s2c"><label for="s2c">Запись вебинара с заказчиком <a class="btn" target="_blank" href="https://disk.yandex.ru/i/Jeaz8rYqQSk_Sg">смотреть</a></label></li>
+      <li><input type="checkbox" id="s2d"><label for="s2d">Чек-листы по блочности, пикселизации и переднему плану <a class="btn" target="_blank" href="https://fil322.github.io/86_87_proverka-na-bitoe/">открыть</a></label></li>
+      <li><input type="checkbox" id="s2e"><label for="s2e">Галерея принятых видео и советы по поиску <a class="btn" target="_blank" href="https://fil322.github.io/86_87_helper/prinyatye.html">открыть</a></label></li>
+    </ul>
+  </div></section>
+
+  <section class="step"><div class="num">3</div><div class="card">
+    <h2>Настройте просмотр как у валидаторов</h2>
+    <p class="sub">Иначе часть блоков, которые видит валидатор, вы просто не заметите.</p>
+    <ul class="check">
+      <li><input type="checkbox" id="s3a"><label for="s3a">Отключите аппаратное ускорение в браузере и перезапустите его (Chrome: Настройки - Система; Edge: Настройки - Система и производительность)</label></li>
+      <li><input type="checkbox" id="s3b"><label for="s3b">Масштаб страницы ровно 100% (Ctrl + 0)</label></li>
+      <li><input type="checkbox" id="s3c"><label for="s3c">Видео - на полный экран, в максимальном разрешении (кроме 8K), проблемные места - на скорости 0,25 (на Vimeo - 0,5)</label></li>
+      <li><input type="checkbox" id="s3d"><label for="s3d">Темные видео - в темном помещении и на максимальной яркости экрана. Блоки лучше видны в движении - они "шевелятся"</label></li>
+    </ul>
+  </div></section>
+
+  <section class="step"><div class="num">4</div><div class="card">
+    <h2>Пройдите тренажер</h2>
+    <p class="sub">Цель - 80% совпадений с вердиктами заказчика. Не набрали - повторите, прежде чем идти в работу.</p>
+    <ul class="check">
+      <li><input type="checkbox" id="s4a"><label for="s4a">Вкладка "Блоки: разбор 14.12" - у части видео после ответа открываются скриншоты валидаторов <a class="btn" target="_blank" href="https://fil322.github.io/86_87_helper/trainer.html">тренажер</a></label></li>
+      <li><input type="checkbox" id="s4b"><label for="s4b">Остальные вкладки: качество, звук, граничные случаи, анимация</label></li>
+      <li><input type="checkbox" id="s4c"><label for="s4c">Если пойдете на Vimeo - вкладка "Vimeo" и тренажер в TagMe (46 видео) <a class="btn" target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/s1nw3z1sjtftuqguct5zyo4atw">доступ</a></label></li>
+      <li><input type="checkbox" id="s4d"><label for="s4d">Если пойдете на 1156 - вкладка "1156: сегменты"</label></li>
+    </ul>
+  </div></section>
+
+  <section class="step"><div class="num">5</div><div class="card">
+    <h2>Выберите проект</h2>
+    <p class="sub">После экзамена сразу открыт 87 YouTube. Доступ к 87 Vimeo и 1156 - по заявке в треде. Работать можно на нескольких сразу.</p>
+    <div class="grid">
+      <div class="tile"><h3>87 YouTube</h3><p>Ссылка на видео целиком. 50 ₽ за принятую ссылку.</p></div>
+      <div class="tile"><h3>87 Vimeo</h3><p>То же, но поиск на Vimeo. 50 ₽ за принятую ссылку. <a target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/hj51fj1xxtrsxn1q4aspepx98r">Заявка</a></p></div>
+      <div class="tile"><h3>1156</h3><p>Чистые отрезки 2-10 секунд из видео YouTube. 12 ₽ за принятый сегмент. <a target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/5krp53aazigmdqkjaqneinjguc">Заявка</a></p></div>
+    </div>
+  </div></section>
+
+  <section class="step"><div class="num">6</div><div class="card">
+    <h2>Проверяйте каждую ссылку по порядку</h2>
+    <p class="sub">Так для каждого видео, без исключений.</p>
+    <div class="flow"><b>Нашли видео</b><em>→</em><b>Просмотрели целиком по ТЗ</b><em>→</em><b>Проверили в Антидублях и добавили в базу</b><em>→</em><b>Отправили в TagMe</b></div>
+    <p class="note">Что смотреть: блоки (тени, вода, листва, фон), звук, склейки, вотермарки, пересвет. Антидубли - расширение и веб-приложение: <a target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/4si13f7z6bbxpy3r4oyon8nmtc">инструкция</a>. Сомневаетесь - не отправляйте.</p>
+  </div></section>
+
+  <section class="step"><div class="num">7</div><div class="card">
+    <h2>Работайте небольшими партиями</h2>
+    <div class="flow"><b>5 ссылок (на 1156 - 10 сегментов)</b><em>→</em><b>ОС в "Моих ответах" за 1-2 рабочих дня</b><em>→</em><b>Разбор ошибок</b><em>→</em><b>Следующие 5</b></div>
+    <p class="note">В выходные проверки нет. Нет ОС на 3-й рабочий день - пишите в тред <a target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/szr4a1udb3gztc9ro1o3qpzdmh">"Не пришла ОС"</a>.</p>
+  </div></section>
+
+  <section class="step"><div class="num">8</div><div class="card">
+    <h2>Считайте свой результат</h2>
+    <p class="sub">Заказчик оценивает первые задания на каждом проекте отдельно.</p>
+    <div class="grid">
+      <div class="tile ok"><h3>Продолжаете</h3><p>87: минимум 12 принятых из первых 20.<br>1156: минимум 30 из первых 50 сегментов.</p></div>
+      <div class="tile warn"><h3>Порог не пройти</h3><p>87: отклонено 9 и больше из 20.<br>1156: отклонено 21 и больше из 50.<br>Пробуйте другой проект - там оценка с нуля.</p></div>
+    </div>
+  </div></section>
+
+  <section class="step"><div class="num">9</div><div class="card">
+    <h2>Куда писать</h2>
+    <ul class="check">
+      <li><input type="checkbox" id="s9a"><label for="s9a">Вопрос во время сбора или по ТЗ <a class="btn" target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/4xs5zei4epbrxdj5x4np9akqoe">тред "Вопросы"</a></label></li>
+      <li><input type="checkbox" id="s9b"><label for="s9b">Не согласны с ОС или непонятна ошибка <a class="btn" target="_blank" href="https://mm.data-light.ru/data-light-assessors/pl/w79xbcumojfyik8c7qj5jg5e4r">тред "Разбор ошибок"</a></label></li>
+      <li><input type="checkbox" id="s9c"><label for="s9c">Доступы, экзамен, оплата - в личку @v.gerasimova или @mariasergheevna</label></li>
+    </ul>
+  </div></section>
+
+  <footer>Все ссылки также в закрепе канала 86/87/1156</footer>
+</div>
+<script>
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('input[type=checkbox]'));
+  var KEY='roadmap87_v1', st={};
+  try{ st=JSON.parse(localStorage.getItem(KEY)||'{}'); }catch(e){ st={}; }
+  function upd(){
+    var n=boxes.filter(function(b){return b.checked}).length;
+    document.getElementById('cnt').textContent=n+' из '+boxes.length;
+    document.getElementById('bar').style.width=(boxes.length? n/boxes.length*100:0)+'%';
+  }
+  boxes.forEach(function(b){
+    b.checked=!!st[b.id];
+    b.addEventListener('change',function(){
+      st[b.id]=b.checked;
+      try{ localStorage.setItem(KEY,JSON.stringify(st)); }catch(e){}
+      upd();
+    });
+  });
+  upd();
+})();
+</script>
+</body>
+</html>
